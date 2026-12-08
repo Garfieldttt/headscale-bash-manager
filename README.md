@@ -1,5 +1,7 @@
 # headscale-bash-manager
 
+Blog post (German): https://selfhosted.rzen.at/headscale-bash-manager/
+
 A full-featured terminal UI for managing a [Headscale](https://github.com/juanfont/headscale) server (self-hosted Tailscale control plane). Runs directly on the Headscale server.
 ## Requirements
 
